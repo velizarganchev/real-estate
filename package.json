@@ -29,7 +29,7 @@
     "eslint-config-next": "13.1.6",
     "moment": "^2.29.4",
     "moment-range": "^4.0.2",
-    "mongoose": "^6.9.0",
+    "mongoose": "^6.13.12",
     "next": "^13.1.6",
     "next-absolute-url": "^1.2.2",
     "next-auth": "^4.22.1",
